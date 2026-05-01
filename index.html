@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction System</title>
+
+    <!--  Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body{font-family:Arial,sans-serif;margin:0;background:#f4f7fb;color:#222}
+        header{background:#c62828;color:#fff;padding:20px;text-align:center}
+        .logo{width:70px;height:70px;display:block;margin:0 auto 10px}
+        .container{max-width:1100px;margin:auto;padding:20px}
+        .card{background:#fff;padding:20px;margin:15px 0;border-radius:14px; box-shadow:0 4px 10px rgba(0,0,0,.08)}
+        h2{color:#c62828}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+        input,select,button{width:100%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+        button{background:#c62828;color:#fff;border:none;cursor:pointer}
+        .result{font-size:20px;font-weight:bold;padding:12px;border-radius:10px;background:#e8f5e9}
+        table{width:100%;border-collapse:collapse}
+        th,td{border:1px solid #ddd;padding:8px;text-align:center}
+        th{background:#c62828;color:#fff}
+        footer{text-align:center;padding:15px;color:#666}
+
+        .cover.page{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            text-align:center;
+            height:100vh;
+        }
+
+        .print-btn{
+            width:auto;
+            padding:10px 20px;
+            margin-top:15px;
+        }
+
+        @media print{
+            .print-btn{ display:none; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img class="logo" src="https://tse1.mm.bing.net/th/id/OIP.Kf_SMk6YXNp21IXZJIeETwAAAA?pid=Api&P=0&h=180">
+    <h1>Heart Disease Prediction System</h1>
+    <p>Using ANN, RBF and CBR Techniques</p>
+</header>
+
+<!-- COVER -->
+<div class="cover page">
+    <p><b>Name:</b> SHIVAM VERMA</p>
+    <p><b>Roll No:</b> 202310101110439</p>
+    <p><b>Subject:</b> SEMINAR</p>
+    <p><b>Subject Code:</b> UCS6702Pj</p>
+    <p><b>Group:</b> CX-65</p>
+    <p><b>Submitted by:</b> Dr. Mohad Nadem</p>
+
+    <button class="print-btn" onclick="window.print()">🖨 Print / Save PDF</button>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Project Overview</h1>
+        <h2>Heart disease is one of the most hazardous diseases to human which shows the way to death all over the world since 15 years.</h2>
+        <h2>Many researches have been done with the techniques of knowledge discovery in various fields for Heart Disease prediction and have shown the acceptable levels of accuracy. </h2>
+        <h2>By investigating the survey of those accuracy levels, this research paper is proposed to help doctors not only to diagnose and predict the heart disease by achieving accuracy levels but also helps to prescribe the medicine successfully according to the predicted disease.</h2>
+        <h2>In this paper assessment is done by two methodologies, Artificial Neural Network (ANN) by testing the datasets, Case Based Reasoning (CBR) image similarity search by mapping the similarities of images of old patients that are stored in database for heart disease prediction.</h2>
+        <h2>The result of the evaluation of CBR is also implemented for prescribing medicine from the history of old patients with GRNN and RBF successfully.</h2>
+        <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*L71aqkvo4f8UoHOh_usWFg.png">
+        <h1> KeyWords:<h1>
+            <h2>Artificial neural network (ANN), Case Based Reasoning (CBR), Generalized Regression Neural network (GRNN) and Radial basis function (RBF).</h2>
+
+    </div>
+
+    <div class="card grid">
+        <div>
+            <h2>Objectives</h2>
+            <ul>
+                <li>Build an accurate prediction system</li>
+                <li>Compare ANN, RBF, and CBR techniques</li>
+                <li>Reduce diagnosis time</li>
+                <li>Support decision making</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Technology Used</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>MATLAB (Optional)</li>
+                <li>Dataset: UCI Heart Disease</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Evaluation</h2>
+            <ul>
+                <li>Accuracy</li>
+                <li>Precision</li>
+                <li>Recall</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Methodology</h2>
+        <ol>
+            <li>Collect patient data</li>
+            <li>Preprocess and normalize data</li>
+            <li>Train models</li>
+            <li>Test and compare results</li>
+            <li>Predict new patient risk</li>
+        </ol>
+    </div>
+
+    <div class="card grid">
+        <div>
+            <h2>ANN Model</h2>
+            <p>Artificial Neural Network learns patterns from data. Uses input, hidden and output layers.</p>
+        </div>
+
+        <div>
+            <h2>RBF Model</h2>
+            <p>Radial Basis Function Network uses distance-based neurons.</p>
+        </div>
+
+        <div>
+            <h2>CBR Model</h2>
+            <p>Case-Based Reasoning solves new problems using past cases.</p>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- INPUT SECTION -->
+        <div class="card">
+            <h2>Patient Risk Prediction Demo</h2>
+
+            <input type="number" id="age" placeholder="Age">
+            <input type="number" id="bp" placeholder="Blood Pressure">
+            <input type="number" id="chol" placeholder="Cholesterol">
+            <input type="number" id="bmi" placeholder="BMI">
+            <input type="number" id="sugar" placeholder="Blood Sugar">
+            <input type="number" id="hr" placeholder="Heart Rate">
+
+            <select id="ecg">
+                <option value="0">Normal ECG</option>
+                <option value="1">Abnormal ECG</option>
+            </select>
+
+            <button onclick="predictRisk()">Predict Risk</button>
+
+            <div id="output" class="result">Enter data and click predict.</div>
+        </div>
+
+        <!--  CHART SECTION -->
+        <div class="card">
+            <h2>Risk Score Diagram</h2>
+
+            <!-- REPLACED IMAGE WITH CANVAS -->
+            <canvas id="riskChart" height="120"></canvas>
+
+        </div>
+
+    </div>
+    <div class="card">
+        <h2>Healthy Range Table</h2>
+        <table>
+            <tr><th>Parameter</th><th>Normal</th><th>High Risk</th></tr>
+            <tr><td>Blood Pressure</td><td>90/60 - 120/80</td><td>140+</td></tr>
+            <tr><td>Cholesterol</td><td>&lt;200</td><td>240+</td></tr>
+            <tr><td>BMI</td><td>18.5 - 24.9</td><td>30+</td></tr>
+            <tr><td>Blood Sugar</td><td>70 - 99</td><td>126+</td></tr>
+            <tr><td>Heart Rate</td><td>60 - 100</td><td>&lt;60 or &gt;100</td></tr>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Risk Score Diagram</h2>
+        <img src="https://user-images.githubusercontent.com/81866123/154522547-a5316be8-7800-4e31-809d-2eb02ca8da77.png" height="700" width="550">
+    </div>
+
+    <div class="card">
+        <h2>Proposed Approach Neural Network Implementation</h2>
+        <img src="https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/a8dd720bbc51472ae1ab96dcb5e21b4392144d27/2-Figure2-1.png" height="600" width="550">
+    </div>
+
+    <div class="card">
+        <h2>Experimental Analysis</h2>
+        <p>Analysis is done for both diagnosis and prescription of medicine. If a present patient is
+            affected by the symptoms of heart disease this ANN and CBR is used to predict whether
+            patient is affected by the heart disease with the training sets and the type of heart
+            disease. With the type of the heart disease medicines are prescribed with high accuracy
+            by analyzing the results. The following analysis shows the discussion of three diseases for
+            medicine prescription.</p>
+        <h2>Congenital Heart Disease</h2>
+        <p>A. Medicine prescribed by RBF 08, 07, 14,16,18,40,43,29,30 B. Medicine given by doctors
+            from database. 08, 07,15,19,20,21,45,47 CODE FOR MEDICINE MEDICINE NAME 01
+            Danaparoid (Orgaran) 02 Enoxaparin (Lovenox) 03 Heparin (various) 04 Aspirin CA 05
+            Clopidogrel (Plavix®) 06 Dipyridamole 07 Diuretics ch 08 Beta blockers CA ch 09
+            fosinopril(Monopril ) 10 hydrochlorothiazide 11 Nitroglycerin CA 12
+            spironolactone(Aldactone ) 13 olmesartan(Benicar ) 14 Angiotensin CA 15 Inotropes ch 16
+            quinapril(Accupril ) 17 Calcium channel blockers CA 18 diltiazem(Cardizem , others...) 19
+            Nesiritidech 20 Digoxin ch 21 Aldosterone antagonists</p>
+        <h2>Expected Result</h2>
+        <p>High prediction accuracy. Better healthcare support.</p>
+
+        <h2>Conclusion</h2>
+        <p>The principle target of this examination is to assess the utilization of artificial neural
+            network with Multilayer perceptron neural network in analysis of heart diseases.The
+            performance of back propagation neural network with the prediction accuracy is
+            satisfactory but to increase the level of accuracy and to know the type of heart disease the
+            CBR technique is integrated with ANN.So the accuracy of 97% is adapted by using the old
+            patient records. In this paper CBR is not only used to increase the accuracy but also to
+            predict the type of heart disease. With this output of CBR which has not only the type of
+            heart disease but also the medicine prescribed is used to know the medicine by
+            comparing it with the original medicine and the medicines given by the RBF (Radial Basis
+            Function).The medicine prescribed by the above method gives 98% comparatively.</p>
+    </div>
+
+</div>
+
+<footer>Developed for Academic Project</footer>
+
+<script>
+    let chart;
+
+    function predictRisk(){
+
+        let age=+document.getElementById('age').value||0;
+        let bp=+document.getElementById('bp').value||0;
+        let chol=+document.getElementById('chol').value||0;
+        let bmi=+document.getElementById('bmi').value||0;
+        let sugar=+document.getElementById('sugar').value||0;
+        let hr=+document.getElementById('hr').value||0;
+        let ecg=+document.getElementById('ecg').value;
+
+        let score=0;
+
+        if(age>50)score++;
+        if(bp>140)score++;
+        if(chol>=240)score++;
+        if(bmi>=30)score++;
+        if(sugar>=126)score++;
+        if(hr<60||hr>100)score++;
+        if(ecg==1)score++;
+
+        let msg='Low Risk';
+        if(score>=5)msg='High Risk';
+        else if(score>=3)msg='Medium Risk';
+
+        document.getElementById('output').innerText =
+            'Prediction Result: '+msg+' (Score: '+score+')';
+
+        let ctx=document.getElementById('riskChart').getContext('2d');
+
+        if(chart){
+            chart.destroy();
+        }
+
+        chart=new Chart(ctx,{
+            type:'bar',
+            data:{
+                labels:['Age','BP','Chol','BMI','Sugar','HR'],
+                datasets:[{
+                    label:'Patient Values',
+                    data:[age,bp,chol,bmi,sugar,hr],
+                    backgroundColor:[
+                        '#c62828','#1565c0','#2e7d32',
+                        '#ff8f00','#6a1b9a','#00838f'
+                    ]
+                }]
+            },
+            options:{
+                responsive:true,
+                plugins:{
+                    legend:{display:true}
+                }
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
